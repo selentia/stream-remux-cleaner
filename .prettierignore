@@ -1,0 +1,9 @@
+dist/
+release/
+release-*/
+node_modules/
+resources/bin/
+.cache/
+coverage/
+licenses/
+package-lock.json

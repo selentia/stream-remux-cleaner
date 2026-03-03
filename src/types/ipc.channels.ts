@@ -1,0 +1,57 @@
+export const IPC_CHANNELS = {
+  MEDIA_ANALYZE: 'media:analyze',
+  MEDIA_REMUX: 'media:remux',
+  MEDIA_CANCEL: 'media:cancel',
+  MEDIA_PICK_FILES: 'media:pick-files',
+  MEDIA_QUEUE_REMOVE: 'media:queue:remove',
+  MEDIA_QUEUE_REORDER: 'media:queue:reorder',
+  MEDIA_OPEN_FOLDER: 'media:open-folder',
+  APP_OPEN_LICENSE_WINDOW: 'app:open-license-window',
+  APP_OPEN_EXTERNAL: 'app:open-external',
+  WINDOW_GET_STATE: 'window:get-state',
+  WINDOW_MINIMIZE: 'window:minimize',
+  WINDOW_TOGGLE_MAXIMIZE: 'window:toggle-maximize',
+  WINDOW_CLOSE: 'window:close',
+  SETTINGS_GET: 'settings:get',
+  SETTINGS_SET_LOCALE: 'settings:set-locale',
+  SETTINGS_SET_OUTPUT_MODE: 'settings:set-output-mode',
+  MEDIA_STATE: 'media:state',
+  MEDIA_PROGRESS: 'media:progress',
+  MEDIA_DONE: 'media:done',
+  MEDIA_ERROR: 'media:error',
+  MEDIA_QUEUE: 'media:queue',
+  SETTINGS_UPDATED: 'settings:updated',
+  WINDOW_STATE: 'window:state',
+} as const;
+
+export const IPC_COMMAND_CHANNELS = [
+  IPC_CHANNELS.MEDIA_ANALYZE,
+  IPC_CHANNELS.MEDIA_REMUX,
+  IPC_CHANNELS.MEDIA_CANCEL,
+  IPC_CHANNELS.MEDIA_PICK_FILES,
+  IPC_CHANNELS.MEDIA_QUEUE_REMOVE,
+  IPC_CHANNELS.MEDIA_QUEUE_REORDER,
+  IPC_CHANNELS.MEDIA_OPEN_FOLDER,
+  IPC_CHANNELS.APP_OPEN_LICENSE_WINDOW,
+  IPC_CHANNELS.APP_OPEN_EXTERNAL,
+  IPC_CHANNELS.WINDOW_GET_STATE,
+  IPC_CHANNELS.WINDOW_MINIMIZE,
+  IPC_CHANNELS.WINDOW_TOGGLE_MAXIMIZE,
+  IPC_CHANNELS.WINDOW_CLOSE,
+  IPC_CHANNELS.SETTINGS_GET,
+  IPC_CHANNELS.SETTINGS_SET_LOCALE,
+  IPC_CHANNELS.SETTINGS_SET_OUTPUT_MODE,
+] as const;
+
+export const IPC_EVENT_CHANNELS = [
+  IPC_CHANNELS.MEDIA_STATE,
+  IPC_CHANNELS.MEDIA_PROGRESS,
+  IPC_CHANNELS.MEDIA_DONE,
+  IPC_CHANNELS.MEDIA_ERROR,
+  IPC_CHANNELS.MEDIA_QUEUE,
+  IPC_CHANNELS.SETTINGS_UPDATED,
+  IPC_CHANNELS.WINDOW_STATE,
+] as const;
+
+export type MediaCommandChannel = (typeof IPC_COMMAND_CHANNELS)[number];
+export type MediaEventChannel = (typeof IPC_EVENT_CHANNELS)[number];

@@ -1,0 +1,9 @@
+export enum JobState {
+  IDLE = 'IDLE',
+  ANALYZING = 'ANALYZING',
+  READY = 'READY',
+  PROCESSING = 'PROCESSING',
+  DONE = 'DONE',
+  ERROR = 'ERROR',
+  CANCELLED = 'CANCELLED',
+}
